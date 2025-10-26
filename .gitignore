@@ -1,0 +1,13 @@
+# Compressed files (original zip not needed in repo)
+tm-my-image-model.zip
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
